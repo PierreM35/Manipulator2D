@@ -1,7 +1,6 @@
 ﻿using Manipulator2D.Resources;
 using Manipulator2D.Transfos;
 using MathNet.Numerics.LinearAlgebra;
-using System;
 using System.Collections.Generic;
 using System.Linq;
 
